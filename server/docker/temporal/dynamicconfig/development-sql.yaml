@@ -1,0 +1,7 @@
+# Temporal dynamic configuration (hot-reloaded).
+limit.maxIDLength:
+  - value: 255
+    constraints: {}
+system.forceSearchAttributesCacheRefreshOnRead:
+  - value: true # development setup only
+    constraints: {}

@@ -1,0 +1,11 @@
+node_modules
+dist
+backend
+*.tgz
+.vscode
+windsurf_deployment.yaml
+server
+deploy
+docker-compose.yml
+Dockerfile.web
+.env
